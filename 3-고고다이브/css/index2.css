@@ -1,0 +1,208 @@
+@charset "utf-8";
+
+/* 배너구역 */
+section.banner{background-color: #2A2A2A; color: white; height: 50vh; position: relative; margin-top: 81px;}
+section.banner .banneruptxt{padding-top: 12vh; padding-left: 20px;}
+section.banner .banneruptxt p{font-size: 30px;}
+section.banner .banneruptxt h2{font-size: 90px; padding-top: 2vh;}
+section.banner .banneruptxt h2 span{color: #00FF36;}
+section.banner .bannerdowntxt{padding-top: 5vh; padding-left: 20px;}
+section.banner .bannerdowntxt li{display: inline-block; width: 188px; height: 46px; border: #00FF36 1px solid; margin-right: 25px; margin-bottom: 25px; text-align: center; line-height: 46px;
+                                    font-size: 30px; font-weight: bold;}
+section.banner .bannerimg{position: absolute; width: 350px; top: 50%; right: 10%; transform: translateY(-50%);}
+
+
+/* 섹션1구역 */
+section.sec1 h2{font-size: 40px; font-weight: bold; padding: 0 20px; margin-top: 100px; margin-bottom: 50px; position: relative; display: inline-block;}
+section.sec1 .sec1bt li{display: inline-block; width: 228px; height: 56px;  border: solid 1px #dbdbdb; cursor: pointer;
+    line-height: 56px; text-align: center; font-size: 26px; color: #4A4949;}
+section.sec1 .sec1bt li:hover{border: none; background-color: #2A2A2A; font-size: 30px; color: #fff; }
+section.sec1 .swiper-wrapper>div{font-size: 24px; color: #dbdbdb; background-color: #2A2A2A; padding: 26px; text-align: center; cursor: pointer;}
+section.sec1 .swiper-wrapper>div:hover{color: #fff;}
+section.sec1 .sec1bt li.click{border: none; background-color: #2A2A2A; font-size: 30px; color: #fff;}
+section.sec1 .swiper-wrapper>div.white{color: #fff;}
+
+section.sec1 .flex-box .sec1left{width: 42%; margin-top: 50px; border-radius: 8px; overflow: hidden; position: relative;}
+section.sec1 .flex-box .sec1left>div:nth-child(1){overflow: hidden; border-radius: 8px; cursor: pointer;}
+section.sec1 .flex-box .sec1left img{border-radius: 8px; overflow: hidden; transition: all 0.5s;}
+section.sec1 .flex-box .sec1left .sec1lefttxt{font-size: 24px; line-height: 50px; color: white; position: absolute; width: 100%; 
+    text-align: center; bottom: 10%; left: 50%; transform: translateX(-50%); font-weight: bold;}
+section.sec1 .flex-box .sec1left img:hover{transform: scale(1.1);}
+section.sec1 .flex-box .sec1right{width: 58%;}
+section.sec1 .flex-box .sec1right h2{margin-top: 50px; padding: 0 48px;}
+section.sec1 .flex-box .sec1right .price{text-align: right; padding-right: 20px;}
+section.sec1 .flex-box .sec1right .price h3{font-size: 40px;}
+section.sec1 .flex-box .sec1right .price h3 .number{font-size: 50px; padding-left: 10px;}
+section.sec1 .flex-box .sec1right .price h3 .won{font-size: 30px; padding-left: 10px;}
+section.sec1 .flex-box .sec1right .price .discount{margin-top: 20px;}
+section.sec1 .flex-box .sec1right .price .discount li{display: inline-block; vertical-align: bottom; padding: 0 14px;}
+section.sec1 .flex-box .sec1right .price .discount li:nth-child(1){font-size: 24px; font-weight: lighter;}
+section.sec1 .flex-box .sec1right .price .discount li:nth-child(2){font-size: 30px; font-weight: lighter; color: #000; background-color: #FFC0C0; padding: 8px 20px; border-radius: 8px; cursor: pointer;}
+section.sec1 .flex-box .sec1right .price .discount li:nth-child(3){font-size: 30px; font-weight: lighter; color: #000; background-color: #F6D7B4; padding: 8px 20px; border-radius: 8px; cursor: pointer;}
+section.sec1 .flex-box .sec1right .class{padding-left: 48px; padding-right: 20px; margin-top: 62px;}
+section.sec1 .flex-box .sec1right .class .flex-box.classul>li{width: calc(20% - 6px); text-align: center; background-color: #E2E9FF; font-size: 24px; 
+    margin-top: 20px; padding: 20px 0; margin: 0 3px; border-radius: 8px; border: solid 1px #dbdbdb;}
+section.sec1 .flex-box .sec1right .class .flex-box.classul>li.classultb{display: none;}
+section.sec1 .flex-box .sec1right .class h3{font-size: 34px; font-weight: bold; margin-bottom: 20px;}
+section.sec1 .flex-box .sec1right .class .flex-box.classul1>li{width: calc(25% - 6px); text-align: center; background-color: #E2E9FF; font-size: 24px; 
+    margin-top: 20px; padding: 20px 0; margin:6px 3px; border-radius: 8px; border: solid 1px #dbdbdb;}
+
+section.sec1 .flex-box .sec1right .include{padding-left: 48px; padding-right: 20px;}
+section.sec1 .flex-box .sec1right .include h3{font-size: 34px; font-weight: bold; margin-bottom: 20px; margin-top: 50px; display: inline-block;}
+section.sec1 .flex-box .sec1right .include span {font-size: 24px; color: #2D2D2D; padding-left: 40px;}
+section.sec1 .flex-box .sec1right .include span .red{color: #EF1E1E; padding-left: 0;}
+section.sec1 .flex-box .sec1right .include .flex-box.includeul>li{width: calc(33.33% - 6px); text-align: center; background-color: #FFFFFF; font-size: 24px; 
+    margin-top: 20px; padding: 20px 0; margin: 0 3px; border-radius: 8px; border: solid 1px #dbdbdb;}
+section.sec1 .flex-box .sec1right .include .flex-box.includeul>li.includeultb{display: none;}
+section.sec1 .flex-box .sec1right .include .flex-box.includeul2>li{width: calc(33.33% - 6px); text-align: center; background-color: #FFFFFF; font-size: 24px; 
+    margin-top: 20px; padding: 20px 0; margin: 6px 3px; border-radius: 8px; border: solid 1px #dbdbdb;}
+
+/* 섹션2구역 */
+section.sec2{margin-top: 50px;}
+section.sec2 .flex-box>div{width: calc(25% - 8px); border: solid 1px #dbdbdb; border-radius: 8px; margin: 0 4px; text-align: center; padding: 26px;}
+section.sec2 .flex-box>div img{width: 133px; margin: auto; margin-top: 70px; margin-bottom: 100px;}
+section.sec2 .flex-box>div h3{font-size: 40px; font-weight: bold; margin-bottom: 26px;}
+section.sec2 .flex-box>div p{font-size: 30px;}
+section.sec2 .flex-box>div:nth-child(1){cursor: pointer;}
+
+/* 섹션3구역 */
+section.sec3 h2{font-size: 40px; font-weight: bold; padding: 0 20px; margin-top: 100px; margin-bottom: 50px; position: relative; display: inline-block;}
+section.sec3 span.sec3info{font-size: 24px; color: #2D2D2D; padding-left: 40px;}
+section.sec3 span.sec3info .bold{font-size: 30px; font-weight: bold; color: #000;}
+section.sec3 .sec3main{margin: 0 4px; border-radius: 8px; border: solid 1px #dbdbdb; padding: 36px;}
+section.sec3 .mySwiper_2 .swiperimg {border: solid 1px #dbdbdb; border-radius: 8px;}
+section.sec3 .mySwiper_2 .swiperimg img{border-radius: 8px;}
+section.sec3 .mySwiper_2 p{text-align: center; font-size: 28px; padding: 20px; font-weight: bold;}
+
+/* 테블릿2================ */
+    @media(max-width:1350px){
+
+    }
+    @media(max-width:1200px){
+.container{padding: 0 20px;}
+section.banner{margin-top: 79px;}
+section.banner .bannerimg{width: 250px; top: 40%;}
+section.sec1 .flex-box .sec1left{width: 100%; height: 50vh;}
+section.sec1 .flex-box .sec1left img{ object-fit: cover;}
+section.sec1 .flex-box .sec1right{width: 100%;}
+section.sec1 .flex-box .sec1right h2{padding: 0 20px;}
+section.sec1 .flex-box .sec1right .class{padding-left: 20px;}
+section.sec1 .flex-box .sec1right .include{padding-left: 20px;}
+
+section.sec2 .flex-box>div{width: calc(50% - 20px); margin: 10px;}
+section.sec2 .flex-box>div img{margin-top: 20px; margin-bottom: 20px; width: 100px; height: 100px;}
+
+    }
+    @media(max-width:900px){
+        
+section.banner .bannerimg{right: 3%;}
+section.banner .bannerdowntxt li{font-size: 24px; width: 150px; margin-right: 10px;}
+section.banner .banneruptxt h2 {font-size: 70px;}
+section.sec1 .sec1bt li {font-size: 24px;}
+section.sec1 .sec1bt li.click{font-size: 26px;}
+section.sec1 .swiper-wrapper>div{padding: 26px 10px;}
+section.sec1 .flex-box .sec1right .class .flex-box.classul>li{font-size: 20px;}
+section.sec1 .flex-box .sec1right .class .flex-box.classul1>li{font-size: 20px;}
+section.sec1 .flex-box .sec1right .include span {font-size: 20px;}
+section.sec1 .flex-box .sec1right .include .flex-box.includeul>li{font-size: 20px;}
+section.sec1 .flex-box .sec1right .include .flex-box.includeul2>li{font-size: 20px;}
+section.sec1 h2{font-size: 36px;}
+section.sec1 .flex-box .sec1right .price h3{font-size: 30px;}
+section.sec1 .flex-box .sec1right .price h3 .number{font-size: 40px;}
+section.sec1 .flex-box .sec1right .price h3 .won{font-size: 24px;}
+section.sec1 .flex-box .sec1right .price .discount li:nth-child(2){font-size: 24px;}
+section.sec1 .flex-box .sec1right .price .discount li:nth-child(3){font-size: 24px;}
+section.sec2 .flex-box>div img{ width: 80px; height: 80px;}
+section.sec2 .flex-box>div h3{font-size: 30px;}
+section.sec2 .flex-box>div p{font-size: 24px;}
+section.sec2 .flex-box>div{padding: 26px 55px;}
+section.sec3 h2{font-size: 36px;}
+section.sec3 span.sec3info{font-size: 20px;}
+section.sec3 span.sec3info .bold{font-size: 24px;}
+
+
+    }
+
+    @media(max-width:720px){
+        .container{padding: 0 10px;}
+        section.sec1 .flex-box .sec1right h2{padding: 0;}
+        section.sec1 .flex-box .sec1right .price{padding-right: 20px;}
+        section.banner .bannerimg{right: auto; left: 50%; top: 15%; transform: translateY(0%) translateX(-50%) }
+        section.banner{height: 100vh; margin-top: 0;}
+        section.banner .banneruptxt p{font-size: 20px;}
+        section.banner .banneruptxt h2{font-size: 50px;}
+        section.banner .banneruptxt{padding-top: 55vh; padding-left: 0; text-align: center;}
+        section.banner .bannerdowntxt {padding-left: 0; text-align: center;}
+        section.banner .bannerdowntxt li{margin-right: 0; margin: 10px; font-size: 20px;width: 120px; margin: 5px;}
+        section.sec1 h2{font-size: 24px; margin: 70px 0 30px 0;}
+        section.sec1 .sec1bt li{font-size: 16px; width: 30%;}
+        section.sec1 .sec1bt li.click{font-size: 18px;}
+        section.sec1 .flex-box .sec1left .sec1lefttxt{font-size: 16px; line-height: 25px; bottom: 5%;}
+        
+        section.sec1 .swiper-wrapper>div{font-size: 16px;}
+        section.sec1 .flex-box .sec1right h2{margin: 20px 0; font-size: 20px;}
+        section.sec1 .flex-box .sec1right .price h3{font-size: 20px;}
+        section.sec1 .flex-box .sec1right .price h3 .number{font-size: 30px;}
+        section.sec1 .flex-box .sec1right .price h3 .won{font-size: 16px;}
+        section.sec1 .flex-box .sec1right .price .discount li:nth-child(1){font-size: 16px; padding: 0 7px;}
+        section.sec1 .flex-box .sec1right .price .discount li:nth-child(2){font-size: 16px; padding: 8px 12px; }
+        section.sec1 .flex-box .sec1right .price .discount li:nth-child(3){font-size: 16px; padding: 8px 12px; }
+        section.sec1 .flex-box .sec1right .class h3{font-size: 20px; padding-left: 20px;}
+        section.sec1 .flex-box .sec1right .class .flex-box.classul>li{width: calc(33.33% - 6px); margin: 3px; font-size: 16px;}
+        section.sec1 .flex-box .sec1right .class .flex-box.classul1>li{width: calc(33.33% - 6px); font-size: 16px; margin: 3px;}
+        section.sec1 .flex-box .sec1right .class .flex-box.classul>li.classultb{display: block; text-align: center;}
+        section.sec1 .flex-box .sec1right .class .flex-box.classul1>li.classultb2{display: none;}
+        section.sec1 .flex-box .sec1right .class{margin-top: 50px; padding: 0px;}
+        section.sec1 .flex-box .sec1right .include h3{font-size: 20px; display: block;  margin-bottom: 10px; padding-left: 20px;}
+        section.sec1 .flex-box .sec1right .include span{font-size: 14px; padding-left: 20px; }
+        section.sec1 .flex-box .sec1right .include span.br{display: block;}
+        section.sec1 .flex-box .sec1right .include{padding: 0;}
+        section.sec1 .swiper-wrapper>div{padding: 26px 10px;}
+        section.sec1 .flex-box .sec1right .include .flex-box.includeul{margin-top: 20px;}
+        section.sec1 .flex-box .sec1right .include .flex-box.includeul>li{width: calc(50% - 6px); font-size: 16px; margin: 3px;}
+        section.sec1 .flex-box .sec1right .include .flex-box.includeul2>li{width: calc(50% - 6px); font-size: 16px; margin: 3px;}
+        section.sec1 .flex-box .sec1right .include .flex-box.includeul>li.includeultb{display: block;}
+        section.sec1 .flex-box .sec1right .include .flex-box.includeul2>li.includeultb2{display: none;}
+
+        section.sec2 .flex-box>div{padding: 0;}
+        section.sec2 .flex-box>div img{width: 60px; height: 60px;}
+        section.sec2 .flex-box>div h3{font-size: 24px; margin-bottom: 10px;}
+        section.sec2 .flex-box>div p{font-size: 14px; margin-bottom: 20px;}
+        section.sec2 .flex-box>div p span{display: block;}
+
+
+        section.sec3 h2{font-size: 24px; margin: 70px 0 4px 0;}
+        section.sec3 span.sec3info{font-size: 14px; display: block; padding: 0 20px;}
+        section.sec3 span.sec3info .bold{font-size: 16px;}
+        section.sec3 .sec3main{margin-top: 20px; padding: 20px 20px 0px 20px;}
+        section.sec3 .mySwiper_2 p{padding: 20px 0; font-size: 16px;}
+    }
+
+
+
+    @media(max-width:640px){
+        header .flex-box img{margin-left: 10px;}
+        header .flex-box ul li.menu{padding: 10px;}
+
+    }
+
+    @media(max-width:600px){
+
+
+    }
+    @media(max-width:590px){
+
+    }
+    @media(max-width:550px){
+
+
+    }
+    @media(max-width:450px){
+
+    }
+
+    @media(max-width:400px){
+
+    }
+
+

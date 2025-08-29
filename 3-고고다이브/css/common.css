@@ -1,0 +1,107 @@
+@charset "utf-8";
+
+
+*{margin: 0;padding: 0;box-sizing: border-box;text-decoration: none; list-style: none;}
+@font-face {
+    font-family: 'Pretendard-Regular';
+    src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+}
+body{font-family: 'Pretendard-Regular'; background-color: #fff;}
+img{width: 100%;display: block;}
+a{color: white;}
+a:hover{color: #00FF36}
+.flex-box{display: flex; flex-wrap: wrap;}
+.r{border: solid 1px red;}
+.container{max-width: 1496px; margin: auto;}
+html {scroll-behavior: smooth;}
+span.circle{position: absolute; display: inline-block; width: 21px; height: 21px; border-radius: 50%; background-color: #00FF36; top: -10px; right: -10px;}
+
+
+
+/* 해더구역 */
+header{width: 100%; position: fixed; z-index: 100; left: 0; top: 0; 
+    background-color: #101733;}
+header .flex-box{justify-content: space-between; align-items: center;}
+header .flex-box img{width: 200px;}
+header .flex-box ul li{display: inline-block; padding: 30px 22px; font-size: 18px; font-weight: bold;}
+header .flex-box ul li.menu{display: none;}
+
+/* 테블릿메뉴버튼 */
+section.menutb{color: white; background-color: #101733; text-align: center; line-height: 200%; font-size: 26px; font-weight: bold; width: 100%; position: fixed; left: 0; top: 80px; z-index: 100; display: none;}
+section.menutb>div li{background-color: #101733; padding: 10px 0;}
+
+/* 푸터구역 */
+footer{background-color: #101733; color: white; margin-top: 130px;}
+footer .flex-box{justify-content: space-between;}
+footer .logo{width: 200px; margin-bottom: 40px; margin-top: 40px;}
+footer .flex-box>div li{display: inline-block; margin-right: 40px; margin-bottom: 20px; font-size: 18px;}
+footer .flex-box>div ul{margin-left: 130px;}
+footer .flex-box>div img{display: inline-block;}
+footer .flex-box p{text-align: right; margin-top: 70px;}
+footer .flex-box .footerrightimg{margin-top: 30px; margin-bottom: 130px; text-align: right;} 
+footer .flex-box .footerrightimg>li:nth-child(3){margin: 0;}
+
+
+
+/* 테블릿2================ */
+    @media(max-width:1350px){
+        header .flex-box ul li{display: none}
+        header .flex-box ul li.menu{display: flex; font-size: 50px; padding: 10px 40px;}
+        header .flex-box img{margin-left: 40px;}
+
+        footer .logo{margin-left: 20px;}
+        footer .flex-box p{margin-right: 20px;}
+        footer .flex-box>div ul{margin-left: 50px;}
+        footer .flex-box .footerrightimg{margin-right: 20px;}
+        footer .flex-box .footerrightimg>li{width: 50px;}
+    }
+    @media(max-width:1200px){
+
+        footer{margin-top: 90px;}
+        a:hover{color: #fff}
+
+    }
+    @media(max-width:900px){
+
+        footer{position: relative;}
+        footer .flex-box .footerrightimg{position: absolute; top: 5%; right: 5%;}
+        footer .flex-box p{margin-left: 20px; margin-bottom: 40px; margin-top: 40px;}
+
+    }
+
+    @media(max-width:775px){
+        span.circle{width: 10px; height: 10px; top: -5px; right: 0px;}
+
+        footer{margin-top: 70px;}
+        footer .flex-box>div li{display:block; margin-right: 40px; margin-bottom: 20px; font-size: 18px;}
+        footer .flex-box .footerpc{display: flex; flex-wrap: wrap;}
+        footer .flex-box>div li{margin-right: 0; font-size: 16px;}
+        footer .flex-box .footerpc>ul:nth-child(1){width: 25%; margin-bottom: 20px;}
+        footer .flex-box .footerpc>ul:nth-child(2){width: 25%;}
+        footer .flex-box .footerpc>ul:nth-child(3){width: 100%;}
+        footer .flex-box .footerpc>ul:nth-child(3) li{display: inline-block; padding-right: 10px;}
+        footer .flex-box .footerpc>ul:nth-child(4){width: 100%;}
+        footer .flex-box .footerpc>ul span{display: block;}
+        footer .flex-box .footerpc>ul span.misa{display: none;}
+        footer .flex-box .footerpc>ul:nth-child(4) li{display: inline-block; padding-right: 10px;}
+        footer .flex-box .footerrightimg{right: 0;}
+
+    }
+
+
+
+    @media(max-width:640px){
+        header .flex-box ul li.menu{display: flex; font-size: 35px; padding: 10px 20px;}
+        header .flex-box img{margin-left: 20px; width: 150px;}
+
+    }
+
+
+    @media(max-width:550px){
+        section.menutb{top: 61px;}
+
+    }
+ 
+

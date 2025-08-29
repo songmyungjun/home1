@@ -1,0 +1,10 @@
+@charset "utf-8";
+*{margin: 0;padding: 0;box-sizing: border-box;text-decoration: none; list-style: none;}
+body{font-family:"EB Garamond","Gowun Batang", sans-serif; background-color: #F5F4F4;}
+img{width: 100%;display: block;}
+a{color: white;}
+a:hover{color: #8BAAAD}
+.flex-box{display: flex; flex-wrap: wrap;}
+.r{border: solid 1px red;}
+.container{max-width: 1400px; margin: auto;}
+
