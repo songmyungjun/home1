@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://kit.fontawesome.com/f3a42affe1.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Gowun+Batang&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/index.css">
+<link rel="icon" href="img/캐릭터.png">
+
+<title>송명준 포트폴리오</title>
+<style>
+
+section.sec1{background-color: #1C1A20; height: 100vh; color: white; position: relative; overflow: hidden;}
+section.sec1 h3{font-size: 40px; font-weight: bold; padding: 169px 0px 0px 212px;}
+section.sec1 h2{font-size: 120px; font-weight: bold; padding: 46px 0px 0px 212px; letter-spacing: 6px;}
+section.sec1 h4{font-size: 40px; font-weight: normal; padding: 220px 0px 0px 212px;}
+section.sec1 h4 span{font-size: 46px; font-weight: bold;}
+section.sec1>div.horizon>div{display: inline-block; vertical-align: middle; position: absolute; }
+section.sec1>div .circle{width: 18px; height: 18px; background-color: white; border-radius: 50%; left: 212px; top: 60%; animation-name: opa; animation-duration: 4s;}
+section.sec1>div .horizonline{width: 100%; height: 1px; background-color: white; border-radius: 50%; left: 280px; top: 61%; animation-name: left; animation-duration: 2s;}
+section.sec1>div.vertical{width: 1px; height: 100%; background-color: white; top: 0; right: 15%; position: absolute; animation-name: down; animation-duration: 2s;}
+
+@keyframes opa {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+@keyframes left {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+@keyframes down {
+    0% {
+        transform: translateY(-100%);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+section.sec2{background-color: #1C1A20;color: white; height: 100vh; position: relative;}
+section.sec2 .flex-box.main{align-items: center; position: absolute; top: 50%; width: 100%; transform: translateY(-50%);}
+section.sec2 .flex-box>div.sec2left{width: 30%;}
+
+section.sec2 .flex-box>div.sec2left img{width: 249px; margin: auto;}
+section.sec2 .flex-box>div.sec2left p{text-align: center; font-size: 32px;font-weight: bold;}
+section.sec2 .flex-box>div.sec2right{width: 70%;}
+section.sec2 .flex-box>div.sec2right h3{font-size: 36px; margin-bottom: 20px;}
+section.sec2 .flex-box>div.sec2right>div{margin-top: 3%;}
+section.sec2 .sec2right .sec2righttxt{width: 70%; border-bottom: solid 1px white; padding-bottom: 20px; margin-left: 20px;}
+section.sec2 .sec2right .sec2righttxt .flex-box{align-items: center;}
+section.sec2 .sec2right .sec2righttxt .flex-box>p{margin-top: 10px;}
+section.sec2 .sec2right .sec2righttxt .flex-box>p:nth-child(1){width: 60%; font-size: 30px; font-weight: bold;}
+section.sec2 .sec2right .sec2righttxt .flex-box>p:nth-child(2){width: 30%; font-size: 22px; text-align: right; }
+section.sec2 .sec2right .sec2righttxt .flex-box>p:nth-child(3){width: 10%; font-size: 22px; text-align: right;}
+section.sec2 .sec2right>div:nth-child(2) .sec2righttxt .flex-box>p:nth-child(1){width: 40%;}
+section.sec2 .sec2right>div:nth-child(2) .sec2righttxt .flex-box>p:nth-child(2){width: 40%; text-align: left;}
+section.sec2 .sec2right>div:nth-child(2) .sec2righttxt .flex-box>p:nth-child(3){width: 20%;}
+
+section.sec3{padding: 40px 30px;}
+section.sec3 h2{font-size: 40px; margin: 80px 0;}
+section.sec3 .flex-box{flex-wrap: nowrap;}
+section.sec3 .flex-box>div{width: 33.33%; padding: 0 40px; text-align: center;}
+section.sec3 .flex-box>div img{transition: all 0.5s;}
+section.sec3 .flex-box>div img:hover{transform: scale(1.1); cursor: pointer;}
+section.sec3 .flex-box>div p{font-size: 28px; text-align: center; font-weight: bold; margin-top: 40px; display: inline-block;}
+
+.modal{position: fixed; width: 100%;  background-color: rgba(0, 0, 0, 0.7); z-index: 10000; left: 0; top: 0;
+       display: none; overflow: auto; height: 100%;}
+.modal-wrap{position: absolute; top: 0; left: 0; width: 100%; z-index: 10001; padding: 50px 0; background-color: rgba(0, 0, 0, 0.7)}
+.modal-body{max-width: 80%; top: 0; background-color: white; border-radius: 30px; margin: auto; position: relative; padding: 20px; text-align: center;}
+.modal-body p{display: inline-block; font-size: 26px; color: white; font-weight: bold; padding: 10px 20px; background-color: #1C1A20; border-radius: 40px; transition: all 0.5s; margin-top: 30px;}
+.modal-body p:hover{background-color: rgb(174, 185, 247); color: #1C1A20;}
+.modal-close{position: absolute; right: 40px; top: 40px; z-index: 20000; font-size: 50px; cursor: pointer;}
+.modal-close.modal-left{right: auto; left: 40px;}
+.modal img{ max-width: 1400px; margin: auto;}
+
+
+
+
+/* * 테블릿===============  */
+    @media(max-width:1200px){
+section.sec1 h3{padding-left: 10%; padding-top: 20%;}
+section.sec1 h2{padding-left: 10%; font-size: 100px;}
+section.sec1 h4{padding-left: 10%; padding-top: 10%;}
+section.sec1 h4 span.space{display: block;}
+section.sec1>div .circle{left: 10%; top: 68%;}
+section.sec1>div .horizonline{left: 15%; top: 68.8%;}
+section.sec1>div.vertical{right: 8%;}
+
+section.sec2{padding: 40px 30px; position: static; height: auto;}
+section.sec2 .flex-box.main{width: auto; position: static; top: auto; transform: none;}
+section.sec2 .flex-box>div.sec2left img{width: 200px;}
+section.sec2 .flex-box>div.sec2left{width: 100%;}
+section.sec2 .flex-box>div.sec2right{width: 100%; margin:0;}
+
+section.sec2 .flex-box>div.sec2right>div{margin-top: 3%; margin-bottom: 5%;}
+section.sec2 .sec2right .sec2righttxt{width: auto;}
+section.sec2 .flex-box>div.sec2right h3{font-size: 28px; margin-bottom: 10px; margin-top: 60px;}
+section.sec2 .sec2right .sec2righttxt .flex-box>p:nth-child(1){width: 80%; font-size: 24px; }
+section.sec2 .sec2right .sec2righttxt .flex-box>p:nth-child(2){width: 60%; font-size: 20px; text-align: left; padding-left: 20px; order: 3;}
+section.sec2 .sec2right .sec2righttxt .flex-box>p:nth-child(3){width: 20%; font-size: 20px; order: 2;}
+section.sec2 .sec2right>div:nth-child(2) .sec2righttxt .flex-box>p:nth-child(1){width: 80%;}
+section.sec2 .sec2right>div:nth-child(2) .sec2righttxt .flex-box>p:nth-child(2){width: 60%; order: 3;}
+section.sec2 .sec2right>div:nth-child(2) .sec2righttxt .flex-box>p:nth-child(3){width: 20%; order: 2;}
+
+section.sec3 h2{font-size: 32px; margin-top: 50px; margin-bottom: 30px;}
+section.sec3 .flex-box{flex-wrap: wrap;}
+section.sec3 .flex-box>div{width: 50%;}
+section.sec3 .flex-box>div p{margin-bottom: 40px; margin-top: 20px;}
+
+    }
+    @media(max-width:767px){
+section.sec1 h3{padding-left: 10%; padding-top: 40%; font-size: 26px;}
+section.sec1 h2{padding-left: 10%; font-size: 46px; letter-spacing: normal; padding-top: 6%;}
+section.sec1 h4{padding-left: 10%; padding-top: 50%; font-size: 28px;}
+section.sec1 h4 span{font-size: 34px;}
+section.sec1 h4 span.space{display: block;}
+section.sec1>div .circle{ left: 10%; top: 50%;}
+section.sec1>div .horizonline{ left: 20%; top: 51%;}
+section.sec1>div.vertical{right: 10%;}
+
+section.sec2 .flex-box>div.sec2left p{font-size: 24px;}
+section.sec2 .flex-box>div.sec2right h3{font-size: 24px; margin-bottom: 10px; margin-bottom: 0; margin-top: 40px;}
+section.sec2 .sec2right .sec2righttxt .flex-box>p:nth-child(1){width: 88%; font-size: 20px; margin-top: 20px; }
+section.sec2 .sec2right .sec2righttxt .flex-box>p:nth-child(2){width: 60%; font-size: 16px; text-align: left; padding-left: 20px; margin-top: 4px;}
+section.sec2 .sec2right .sec2righttxt .flex-box>p:nth-child(3){width: 12%; font-size: 16px; }
+section.sec2 .sec2right>div:nth-child(2) .sec2righttxt .flex-box>p:nth-child(1){width: 60%;}
+section.sec2 .sec2right>div:nth-child(2) .sec2righttxt .flex-box>p:nth-child(2){width: 100%; margin-top: 0;}
+section.sec2 .sec2right>div:nth-child(2) .sec2righttxt .flex-box>p:nth-child(3){width: 40%; }
+
+
+section.sec3 h2{font-size: 24px;}
+section.sec3 .flex-box>div{width: 100%;}
+section.sec3 .flex-box>div p{margin-bottom: 40px; margin-top: 20px; font-size: 20px;}
+.modal-close{ font-size: 30px; right: 15px; top: 10px;}
+.modal-close.modal-left{right: auto; left: 15px; top: 10px;}
+
+.modal-body p{font-size: 16px; margin-top: 0px; padding: 6px 12px;}
+    }
+</style>
+
+</head>
+
+<body>
+    <main>
+        <section class="sec1">
+            <h3>송명준 <span>(Daniel)</span></h3>
+            <h2>PORTFOLIO</h2>
+            <div class="horizon">
+                <div class="circle" ></div>
+                <div class="horizonline" ></div>
+            </div>
+            <div class="vertical">
+                
+            </div>
+            <h4><span>점</span>은 차별을<span class="space"></span> <span>선(先)</span>은 연결을<span class="space"></span> <span>면</span>은 이야기를 담는다.</h4>
+        </section>
+        <section class="sec2">
+            <div class="flex-box main">
+                <div class="sec2left">
+                    <div><img src="img/캐릭터.png" alt=""></div>
+                    <div><p>ABOUT ME</p></div>
+                </div>
+                <div class="sec2right">
+                    <div>
+                        <h3>학력</h3>
+                        <div class="sec2righttxt">
+                            <div class="flex-box">
+                                <p>De La Salle University 졸업</p>
+                                <p>(필리핀) (영어교육학과)</p>
+                                <p>2016</p>
+                            </div>
+                            <div class="flex-box">
+                                <p>De La Salle Santiago Zobel High School 졸업 </p>
+                                <p>(필리핀)</p>
+                                <p>2009</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3>경력</h3>
+                        <div class="sec2righttxt">
+                            <div class="flex-box">
+                                <p>그린컴퓨터학원</p>
+                                <p>UI/UX 반응형 웹디자인 & 웹퍼블리셔</p>
+                                <p>2025</p>
+                            </div>
+                            <div class="flex-box">
+                                <p>에이원홀딩스</p>
+                                <p>세무, 회계, 인사담당</p>
+                                <p>2022 ~ 2023</p>
+                            </div>
+                            <div class="flex-box">
+                                <p>한패스로지스틱스</p>
+                                <p>해상수출업, C/S, 정산</p>
+                                <p>2016 ~ 2021</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3>자격증</h3>
+                        <div class="sec2righttxt">
+                            <div class="flex-box">
+                                <p>포토샵1급</p>
+                                <p></p>
+                                <p>2025</p>
+                            </div>
+                            <div class="flex-box">
+                                <p>1종소형, 1종보통 운전면허증</p>
+                                <p></p>
+                                <p> </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="sec3 container">
+            <h2>반응형 웹페이지</h2>
+            <div class="flex-box">
+                <div>
+                    <img src="img/sec3_1.png" alt="" onclick="open_modal(0)" class=" ">
+                    <p>고고다이브</p>
+                </div>
+                <div>
+                    <img src="img/sec3_2.png" alt=""  onclick="open_modal(1)" class=" ">
+                    <p>서울시립미술관</p>
+                </div>
+                <div>
+                    <img src="img/sec3_3.png" alt="" onclick="open_modal(2)" class=" ">
+                    <p>폭스바겐</p>
+                </div>
+            </div>
+            <h2>상세페이지</h2>
+            <div class="flex-box">
+                <div>
+                    <img src="img/sec3_2_1.png" alt="" onclick="open_modal(3)" class="  ">
+                    <p>명품복숭아</p>
+                </div>
+                <div>
+                    <img src="img/sec3_2_2.png" alt="" onclick="open_modal(4)" class="  ">
+                    <p>대니멕켄지</p>
+                </div>
+            </div>
+            <h2>배너디자인</h2>
+            <div class="flex-box">
+                <div>
+                    <img src="img/sec3_3_1.png" alt="" onclick="open_modal(5)" class="  ">
+                    <p>마켓컬리 모바일배너</p>
+                </div>
+                <div>
+                    <img src="img/sec3_3_2.png" alt="" onclick="open_modal(6)" class=" ">
+                    <p>베스킨라빈스 pc배너</p>
+                </div>
+            </div>
+        </section>
+ </main>
+ 
+ <!-- 모달 0===================   -->
+        <div class="modal" id="acc1">
+            <div class="modal-wrap">
+                <div class="modal-body" style="background-color: #F5F4F4;">
+                    <div class="modal-close"><i class="fa-solid fa-circle-xmark"></i></div>
+                    <div class=" ">
+                        <a href="3-고고다이브/index.html" target="_blank"><p>웹페이지로이동</p></a>
+                        <img src="img/gogodive/gogodive_01.jpg" alt="" >
+                        <img src="img/gogodive/gogodive_02.jpg" alt="" >
+                        <img src="img/gogodive/gogodive_03.jpg" alt="" >
+                        <img src="img/gogodive/gogodive_04.jpg" alt="" >
+                        <img src="img/gogodive/gogodive_05.jpg" alt="" >
+                    </div>
+                </div>
+            </div>
+        </div>
+ <!-- 모달 end ===================   -->   
+ <!-- 모달 1===================   -->
+        <div class="modal" id="acc2">
+            <div class="modal-wrap">
+                <div class="modal-body" style="background-color: #F5F4F4;">
+                    <div class="modal-close"><i class="fa-solid fa-circle-xmark"></i></div>
+                    <div class=" ">
+                        <a href="2-서울시립미술관/index.html" target="_blank"><p>웹페이지로이동</p></a>
+                        <img src="img/seoul/seoul_01.jpg" alt="" >
+                        <img src="img/seoul/seoul_02.jpg" alt="" >
+                        <img src="img/seoul/seoul_03.jpg" alt="" >
+                        <img src="img/seoul/seoul_04.jpg" alt="" >
+                        <img src="img/seoul/seoul_05.png" alt="" >
+                    </div>
+                </div>
+            </div>
+        </div>
+ <!-- 모달 end ===================   -->   
+ <!-- 모달 2===================   -->
+        <div class="modal" id="acc3">
+            <div class="modal-wrap">
+                <div class="modal-body">
+                    <div class="modal-close"><i class="fa-solid fa-circle-xmark"></i></div>
+                    <div class=" ">
+                        <a href="1-폭스바겐/index.html" target="_blank"><p>웹페이지로이동</p></a>
+                        <img src="img/volkswagen/volkswagen_01.jpg" alt="" >
+                        <img src="img/volkswagen/volkswagen_02.jpg" alt="" >
+                        <img src="img/volkswagen/volkswagen_03.jpg" alt="" >
+                        <img src="img/volkswagen/volkswagen_04.jpg" alt="" >
+                        <img src="img/volkswagen/volkswagen_05.jpg" alt="" >
+                    </div>
+                </div>
+            </div>
+        </div>
+ <!-- 모달 end ===================   -->   
+ <!-- 모달 3===================   -->
+        <div class="modal" id="acc3">
+            <div class="modal-wrap">
+                <div class="modal-body" style="background-color: #FEF5F2;">
+                    <div class="modal-close"><i class="fa-solid fa-circle-xmark"></i></div>
+                    <div class="  ">
+                        <img src="img/peach/peach_01.jpg" alt="" >
+                        <img src="img/peach/peach_02.jpg" alt="" >
+                        <img src="img/peach/peach_03.jpg" alt="" >
+                        <img src="img/peach/peach_04.jpg" alt="" >
+                        <img src="img/peach/peach_05.jpg" alt="" >
+                    </div>
+                </div>
+            </div>
+        </div>
+ <!-- 모달 end ===================   -->   
+ <!-- 모달 4===================   -->
+        <div class="modal" id="acc4">
+            <div class="modal-wrap">
+                <div class="modal-body">
+                    <div class="modal-close"><i class="fa-solid fa-circle-xmark"></i></div>
+                    <div class="  ">
+                        <img src="img/dani/dani_01.jpg" alt="" >
+                        <img src="img/dani/dani_02.jpg" alt="" >
+                        <img src="img/dani/dani_03.jpg" alt="" >
+                        <img src="img/dani/dani_04.jpg" alt="" >
+                        <img src="img/dani/dani_05.jpg" alt="" >
+                    </div>
+                </div>
+            </div>
+        </div>
+ <!-- 모달 end ===================   -->   
+ <!-- 모달 5===================   -->
+        <div class="modal" id="acc5">
+            <div class="modal-wrap">
+                <div class="modal-body">
+                    <div class="modal-close modal-left"><i class="fa-solid fa-circle-xmark"></i></div>
+                    <div class="  ">
+                        <img src="img/kurly/kurly_01.jpg" alt="" >
+                        <img src="img/kurly/kurly_02.jpg" alt="" >
+                        <img src="img/kurly/kurly_03.jpg" alt="" >
+                    </div>
+                </div>
+            </div>
+        </div>
+ <!-- 모달 end ===================   -->   
+ <!-- 모달 6===================   -->
+        <div class="modal" id="acc6">
+            <div class="modal-wrap">
+                <div class="modal-body">
+                    <div class="modal-close modal-left"><i class="fa-solid fa-circle-xmark"></i></div>
+                    <div class=" ">
+                        <img src="img/baskin/baskin_01.jpg" alt="" >
+                        <img src="img/baskin/baskin_02.jpg" alt="" >
+                        <img src="img/baskin/baskin_03.jpg" alt="" >
+                        <img src="img/baskin/baskin_04.jpg" alt="" >
+                        <img src="img/baskin/baskin_05.jpg" alt="" >
+
+                    </div>
+                </div>
+            </div>
+        </div>
+ <!-- 모달 end ===================   -->   
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+    let modal = document.querySelectorAll('.modal');  /* 모달창 */
+ 
+    function open_modal(modal_num){  
+           $('body').css('overflow','hidden');      
+
+           modal[modal_num].style.display ='block';  /* 매개변수를 통하여 배열번호를 전달받아 해당 클래스(모달창)를 열어줌 */
+                      
+            $('.modal-close').click(function(){
+                $('body').css('overflow','auto');
+                $('.modal').css('display','none');
+                });  
+         } ;
+</script>
+
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  
+  <!-- Initialize Swiper -->
+  <script>
+   
+ </script>
+
+</body>
+</html>
