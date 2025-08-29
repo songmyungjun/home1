@@ -1,0 +1,258 @@
+@charset "utf-8";
+
+
+/* 배너구역 */
+section.banner video{width: 100%; height: 90vh; margin: auto; object-fit: cover; display: block;}
+section.banner{height: 90vh; padding: 0;}
+
+/* 검색구역 */
+section.search {padding: 0; width: 100%; height: 10vh; background-color: #353D37; color: white; font-size: 18px; font-weight: bold; transition: all 0.5s;}
+section.search input{padding: 10px 20px; width: 304px; border-radius: 40px; margin-left: 20px; border: 0; outline: 0;}
+section.search a{ width: 140px; font-size: 18px; border-radius: 40px; background-color: #8BAAAD; 
+    display: block; padding: 10px 0; margin: auto; color: black; font-weight: bold; transition: all 0.5s;}
+section.search a:hover{background-color: #A98274; color: white;}
+section.search .flex-box{text-align: center; align-items: center; height: 10vh;}
+section.search .flex-box>div:nth-child(1){width: 35%;}
+section.search .flex-box>div:nth-child(2){width: 35%;}
+section.search .flex-box>div:nth-child(3){width: 15%;}
+section.search .flex-box>div:nth-child(4){width: 15%;}
+/* section.search #searchoption{width: 140px; font-size: 18px; border-radius: 40px; background-color: #8BAAAD; 
+    display: block; padding: 10px 0; margin: auto; color: black; font-weight: bold; cursor: pointer; transition: all 0.5s;} */
+/* section.search #searchoption:hover{background-color: #A98274; color: white;} */
+
+section.searchtb{background-color: #353D37; color: white; font-size: 20px; font-weight: bold; width: 100%; text-align: center; display: none; padding: 10px 0px;}
+section.searchtb input{ padding: 10px 0; width: 90%; border-radius: 40px; margin-left: 20px; margin: 10px 0; font-size: 20px; padding-left: 20px; color: black;}
+section.searchtb a{ width: 140px; font-size: 20px; border-radius: 40px; background-color: #8BAAAD; 
+    display: block; padding: 10px 0; margin: auto; color: black; font-weight: bold; transition: all 0.5s;}
+/* section.searchtb #searchoptiontb{width: 140px; font-size: 20px; border-radius: 40px; background-color: #8BAAAD; 
+    display: block; padding: 10px 0; margin: auto; color: black; font-weight: bold; cursor: pointer; transition: all 0.5s;} */
+section.searchtb .flex-box{align-items: center;}
+section.searchtb .flex-box>div:nth-child(1){width: 30%;}
+section.searchtb .flex-box>div:nth-child(2){width: 30%;}
+section.searchtb .flex-box>div:nth-child(3){width: 20%;}
+section.searchtb .flex-box>div:nth-child(4){width: 20%;}
+
+/* 검색옵션구역 */
+section.searchbottom{width: 100%; background-color: #434643; color: white; font-size: 18px; font-weight: bold; height: 12vh;}
+section.searchbottom .flex-box{height: 12vh; align-items: center; text-align: center;}
+section.searchbottom .flex-box>div{width: 25%;}
+
+
+section.searchbottom{display: none; }
+section.searchbottom .flex-box .searchmenu{display: flex; flex-wrap: nowrap;}
+section.searchbottom .flex-box .searchmenu>div{width: 50%; display: inline-block; background-color: white; border-radius: 40px; color: #353D37; padding: 4px; margin: 8px;}
+section.searchbottom .flex-box .searchmenu>div:nth-child(1) i{color: #8BAAAD; margin-left: 7px; cursor: pointer;}
+section.searchbottom .flex-box .searchmenu>div:nth-child(2) i{color: #8BAAAD; margin-left: 22px; cursor: pointer;}
+section.searchbottom .flex-box .ondis{display: flex; flex-wrap: nowrap;}
+section.searchbottom .flex-box .ondis>div {width: 50%; display: inline-block;}
+section.searchbottom .flex-box .ondis>div i{font-size: 25px; margin-right: 10px; vertical-align: middle; color: #8BAAAD;  cursor: pointer;}
+section.searchbottom .flex-box .type{background-color: white; border-radius: 40px; width: 70%; margin: auto; color: #353D37; padding: 4px; margin-top: 8px;}
+section.searchbottom .flex-box .type i{color: #8BAAAD; margin-left: 90px; cursor: pointer;}
+
+/* 섹션1구역 */
+section.sec1{position: relative; text-align: center;}
+section.sec1 h2{display: none;}
+section.sec1 h4{display: none;}
+
+section.sec1 .flex-box{flex-wrap: nowrap;}
+section.sec1 .flex-box>div{width: 50%; }
+section.sec1 .flex-box .swiper-slide>div{width: 412px; height: 669px; object-fit: cover; margin: auto; cursor: pointer;
+    color: white; background-color: #516857; font-size: 24px; font-weight: bold; text-align: center;} 
+section.sec1 .flex-box .swiper-slide>div>div{overflow: hidden;}
+section.sec1 .flex-box .swiper-slide>div img{height: 515px; transition: all 0.5s;}
+section.sec1 .flex-box .swiper-slide>div img:hover{transform: scale(1.1);}
+section.sec1 .flex-box .swiper-slide>div p{margin-top: 10px;}
+section.sec1 .flex-box >div:nth-child(1) .swiper-slide>div> p:nth-child(2){margin-top: 20px;}
+section.sec1 .flex-box >div:nth-child(2) .swiper-slide>div> p:nth-child(2){margin-top: 18px;}
+
+
+
+
+/* 섹션2구역 */
+section.sec2{position: relative; height: 100vh;}
+section.sec2 .container{position: relative;}
+section .sec2_bar{width: 86px; height: 600px; background-color: #C7BFB5; position: absolute; left: 220px; top: 186px; }
+
+section .sec2_img1{width: 257px; height: 327px; position: absolute; top: 236px;}
+section .sec2_img2{width: 257px; height: 327px; position: absolute; top: 406px; left: 280px; }
+section .sec2_img3{width: 368px; height: 229px; position: absolute; top: 184px; right: 180px;}
+section .sec2_img1txt{position: absolute; left: 230px; top: 266px; }
+section .sec2_img1txt p{margin: 10px 0;}
+section .sec2_img1txt2{position: absolute; left: 100px; top: 626px; }
+section .sec2_img1txt3{position: absolute; right: 0; top: 376px; }
+section .sec2_img1txt3 p{margin: 10px 0;}
+section .sec2_img1txt2 p{margin: 10px 0;}
+section .sec2_img1txt4{position: absolute; right: 400px; top: 486px; z-index: 1;}
+section .sec2_img1txt4 p{margin: 10px 0;}
+section .sec2_img1txt5{position: absolute; right: 0px; top: 536px; background-color: white; 
+    color: black; font-size: 20px; font-weight: bold; width: 540px; height: 226px; text-align: left; padding: 20px;}
+section .sec2_img1txt5 p{margin: 10px 0;}
+
+/* 섹션3구역 */
+section.sec3 {position: relative;}
+section.sec3 img{position: relative;}
+section.sec3 .container{position: relative; }
+section.sec3 .sec3imgbox{ width: 80%; height: 70vh; padding-bottom: 100px; overflow: hidden; cursor: pointer;}
+section.sec3 .sec3imgbox img{width: 100%; height: 60vh;}
+section.sec3 .sec3txtbox{position: absolute; width: 35%; bottom: 5px; right: 5px; background-color: #516857; color: white; font-weight: bold; box-shadow: 2px 4px 4px gray; }
+section.sec3 .sec3txtbox p{font-size: 30px; margin: 8px 20px;}
+section.sec3 .sec3txtbox h4{font-size: 24px; font-weight: normal;margin: 4px 20px;}
+section.sec3 .sec3txtbox h5{font-size: 20px; font-weight: normal;margin: 0px 20px; margin-bottom: 8px; color: #CACACA;}
+section.sec3 .rightbardb{padding: 80px 40px;}
+/* 섹션4구역 */
+section.sec4{position: relative;}
+section.sec4 .rightbarb{padding: 80px 40px;}
+section.sec4 .flex-box{flex-wrap: nowrap;}
+section.sec4 .flex-box>div:nth-child(1){width: 55%;}
+section.sec4 .flex-box>div:nth-child(2){width: 45%;}
+section.sec4 .sec4righttop{margin-left: 100px;}
+section.sec4 .flex-box .sec4txtbox{background-color: white; padding: 0px 40px; text-align: left; cursor: pointer; transition: all 0.5s;
+    justify-content: space-between; height: 60px; line-height: 60px; font-size: 24px; position: relative;}
+section.sec4 .flex-box .sec4txtbox span.line{position: absolute; width: calc(100% - 80px); left: 40px; height: 1px; background-color: #353D37; bottom: 0;}
+
+section.sec4 .flex-box .sec4txtbox:hover{background-color:#516857; color: white;}
+section.sec4 .flex-box .sec4txtbox span{font-size: 18px;}
+section.sec4 .flex-box .sec4txtbox .sec4span{font-size: 24px;}
+
+section.sec4 .flex-box .sec4txtbox i{font-size: 16px;}
+section.sec4 .flex-box .sec4txtbox i:hover{color: white;}
+
+section.sec4 .flex-box .sec4txtbox>div{width: auto;}
+section.sec4 .flex-box .sec4txtbox i {margin-right: 10px; color: #516857;}
+
+section.sec4 .flex-box .sec4righttop>div img{height: 230px;}
+
+section.sec4 .container .flex-box .sec4left{margin-top: 24px; position: relative;}
+section.sec4 .container .flex-box .sec4righttop{margin-top: 24px; position: relative;}
+section.sec4 .container .flex-box .sec4left .sec4txt{position: absolute; background-color: #516857; color: white; 
+                                        padding: 10px; right: 0; top: -45px; font-size: 26px; font-weight: bold;}
+section.sec4 .container .flex-box .sec4txtright{position: absolute; background-color: #516857; color: white;
+                                        padding: 10px; right: 0; top: -45px; font-size: 26px; font-weight: bold;}
+section.sec4 .container .flex-box .sec4rightbottom h4{ font-size: 26px; margin: 16px 20px; padding-top: 10px;}
+section.sec4 .container .flex-box .sec4rightbottom h5{ font-size: 20px; margin: 10px 20px;}
+section.sec4 .container .flex-box .sec4rightbottom input{padding: 16px; background-color: #D0CFCD; color: #767676;font-size: 20px; 
+    border: none; border-radius: 40px; font-family: 'Bona Nova SC'; font-weight: bold; margin: 16px 20px;}
+section.sec4 .container .flex-box .sec4rightbottom button{background-color: #516857; color: white; font-size: 24px; font-weight: bold; padding: 10px 30px; 
+                                                border-radius: 40px; border: none; margin: 16px 20px; cursor: pointer; transition: all 0.5s;}
+section.sec4 .container .flex-box .sec4rightbottom button:hover{background-color: #A98274; }
+section.sec4 .container .flex-box .sec4rightbottom{ background-color: white; margin-top: 28px;}
+
+
+.modal{position: fixed; width: 100%;  background-color: rgba(0, 0, 0, 0.7); z-index: 10000; left: 0; top: 0;
+       overflow: auto; height: 100%;}
+.modal-wrap{position: absolute; top: 0; left: 0; width: 100%; z-index: 10001; padding: 50px 0; background-color: rgba(0, 0, 0, 0.7)}
+.modal-body{max-width: 55%; top: 0; background-color: white; border-radius: 30px; margin: auto; position: relative; padding: 20px; text-align: center;}
+.modal-body p{display: inline-block; font-size: 26px; color: white; font-weight: bold; padding: 10px 20px; background-color: #1C1A20; border-radius: 40px; transition: all 0.5s; margin-top: 30px;}
+.modal-body p:hover{background-color: rgb(174, 185, 247); color: #1C1A20;}
+.modal-close{position: absolute; right: 40px; top: 40px; z-index: 20000; font-size: 50px; cursor: pointer;}
+
+.modal img{ max-width: 1400px; margin: auto;}
+
+
+/* * 테블릿===============  */
+    @media(max-width:1200px){
+section.banner{height: 45vh; margin-top: 80px;}
+section.banner video{height: 45vh; margin-top: 80px;}
+
+
+
+
+section.search{display: none;}
+section.searchtb{display: block;}
+
+section.sec1 h2{font-size: 40px; padding: 30px 10px; background-color: #A08963; text-align: left; display: block;}
+section.sec1 .flex-box .swiper-slide>div{width: 90%;}
+
+section.sec2 h3{background-color: #C9B194; font-size: 40px; padding: 30px 10px; margin-top: 50px;}
+section.sec2{height: 860px;}
+section .sec2_bar{left: 50%; transform: translateX(-50%); top: 186px; }
+section .sec2_img1{left: 15%;}
+section .sec2_img2{left: 50%; }
+section .sec2_img3{display: none;}
+section .sec2_img1txt{left: 40%;}
+section .sec2_img1txt2{left: 30%;}
+section .sec2_img1txt3{display: none;}
+section .sec2_img1txt4{position: absolute; right: 20px; top: 780px; z-index: 1; cursor: pointer;}
+section .sec2_img1txt5{display: none;}
+
+section.sec3 h3{font-size: 40px; padding: 30px 10px; background-color: #A08963; margin-top: 50px;} 
+section.sec3 .sec3imgbox img{height: 40vh; margin-top: 100px; margin-left: 20px;}
+section.sec3 .sec3imgbox{padding-bottom: 0;}
+section.sec3 .sec3txtbox {width: auto; bottom: 80px; right: 20px;}
+
+section.sec4 h3{font-size: 40px; padding: 30px 10px; background-color: #C9B194;}
+section.sec4 .flex-box>div:nth-child(1){width: 100%; margin: 10px 20px;}
+section.sec4 .flex-box>div:nth-child(2){width: 100%;}
+section.sec4 .flex-box{flex-wrap: wrap;}
+section.sec4 .sec4righttop{margin: 10px 20px;}
+section.sec4 .flex-box .sec4righttop>div img{height: 33.33vh;}
+section.sec4 .flex-box .sec4txtbox{flex-wrap: nowrap; height: auto; line-height: 40px;}
+section.sec4 .flex-box .sec4txtbox>div:nth-child(1){width: 85%;}
+section.sec4 .flex-box .sec4txtbox>div:nth-child(2){width: 15%; text-align: right;}
+section.sec4 .container .flex-box .sec4left {margin-top: 90px;}
+section.sec4 .container .flex-box .sec4righttop{margin-top: 90px;}
+section.sec4 .container .flex-box .sec4rightbottom{margin-top: 40px;}
+section.sec4 .container .flex-box .sec4rightbottom input {width: 60%;margin: 16px 20px;}
+section.sec4 .container .flex-box .sec4rightbottom button{margin: 16px 0px;margin-left: 40px; display: inline-block;}  
+
+
+section.sec4 .flex-box .sec4txtbox span{line-height: 3;}
+.modal-body{max-width: 90%;}
+
+
+    }
+
+/* 폰================== */
+@media(max-width:767px){
+    header .flex-box{padding: 0;}
+    
+section.banner{margin-top: 50px;}
+section.banner video{margin-top: 50px;}
+
+
+section.sec1 .flex-box>div{width: 100%;}
+section.sec1 .flex-box>div:nth-child(2){display: none;}
+section.sec1 .flex-box{flex-wrap: wrap;}
+section.sec1 h2{font-size: 26px; padding: 20px 10px;}
+section.sec1 h3{display: none;}
+section.sec1 h4{display: inline-block; font-size: 20px; background-color: #8D8D8D; color: white; padding: 10px 20px; border-radius: 40px; width: 40%; margin:50px 10px;}
+section.searchtb .flex-box>div:nth-child(1){width: 50%;}
+section.searchtb .flex-box>div:nth-child(2){width: 50%;}
+section.searchtb .flex-box>div:nth-child(3){width: 50%;}
+section.searchtb .flex-box>div:nth-child(4){width: 50%;}
+/* section.searchtb #searchoptiontb {width: 45%; margin-bottom: 10px;} */
+section.searchtb a{width: 90%; margin-bottom: 10px; margin-top: 10px;}
+section.searchtb a:hover{background-color: #A98274; color: white;}
+
+
+section.sec2{height: 940px;}
+section.sec2 h3{font-size: 26px; padding: 20px 10px;}
+section .sec2_bar{top: 136px;}
+section .sec2_img1{left: 5%; top: 186px;}
+section .sec2_img2{left: 20%; top: 500px;}
+section .sec2_img1txt{left: 35%; top: 350px;}
+section .sec2_img1txt2{left: 35%; top: 760px;}
+section .sec2_img1txt4{left: 50%; top: 880px; transform: translateX(-50%);}
+
+section.sec3 h3{font-size: 26px; padding: 20px 10px;}
+section.sec3 .sec3txtbox p{font-size: 24px;}
+section.sec3 .sec3txtbox h4{display: none;}
+section.sec3 .sec3txtbox h5{display: none;}
+section.sec3 .sec3imgbox{width: 100%; padding: 20px; margin-top: 50px; height: auto;}
+section.sec3 .sec3imgbox img{margin: auto; }
+section.sec3 .sec3txtbox{bottom: 0px;}
+
+section.sec4 h3{font-size: 26px; margin-top: 50px; padding: 20px 10px;}
+section.sec4 .flex-box .sec4txtbox {line-height: 30px; padding: 0px 10px;}
+section.sec4 .flex-box .sec4txtbox p{font-size: 20px; white-space: nowrap;
+    overflow: hidden;   text-overflow: ellipsis;}
+     
+section.sec4 .sec4txtbox>div:nth-child(2){display: none;}
+section.sec4 .sec4txtbox>div:nth-child(1){width: 100%;}
+section.sec4 .sec4span{display: none;}
+section.sec4 .container .flex-box .sec4rightbottom input{margin: auto; margin-left: 20px; width: 90%; margin-right: 20px; margin-top: 10px;}
+section.sec4 .container .flex-box .sec4rightbottom button {width: auto; margin: 16px 20px;}
+section.sec4 .container .flex-box .sec4rightbottom h5{font-weight: normal;}
+section.sec4 .flex-box .sec4txtbox span.line{position: absolute; width: calc(100% - 60px);}
+.modal-close{ font-size: 30px; right: 15px; top: 10px;}
+}
